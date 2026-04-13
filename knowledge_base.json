@@ -1,0 +1,541 @@
+{
+  "version": 5,
+  "created": "2026-03-29T20:07:43.628671",
+  "last_updated": "2026-04-09T22:30:42.595213",
+  "total_concepts": 1,
+  "markets": {
+    "NASDAQ": {
+      "name": "NASDAQ",
+      "concepts": [],
+      "last_researched": null,
+      "signals": []
+    },
+    "US30": {
+      "name": "US30",
+      "concepts": [],
+      "last_researched": null,
+      "signals": []
+    },
+    "GOLD": {
+      "name": "GOLD",
+      "concepts": [],
+      "last_researched": null,
+      "signals": []
+    },
+    "EURUSD": {
+      "name": "EURUSD",
+      "concepts": [],
+      "last_researched": null,
+      "signals": []
+    },
+    "GBPUSD": {
+      "name": "GBPUSD",
+      "concepts": [],
+      "last_researched": null,
+      "signals": []
+    },
+    "BTCUSD": {
+      "name": "BTCUSD",
+      "concepts": [],
+      "last_researched": null,
+      "signals": []
+    },
+    "CRUDE_OIL": {
+      "name": "CRUDE_OIL",
+      "concepts": [],
+      "last_researched": null,
+      "signals": []
+    },
+    "SP500": {
+      "name": "SP500",
+      "concepts": [],
+      "last_researched": null,
+      "signals": []
+    }
+  },
+  "patterns": {},
+  "strategies": {
+    "user_1_salut_numele_meu_este_dan_toma_și_te_fe": {
+      "topic": "Introducere in trading si warrants",
+      "market": "ALL",
+      "summary": "[OPENAI] Dan Toma oferă o introducere a cursului său de trading, evidențiind că acesta se concentrează pe pattern-uri dezvoltate pe baza psihologiei tehnice și statisticii, diferit de metodele tradiționale. De asemenea, el explică conceptul de warrants, un instrument financiar asociat acțiunilor, ce oferă drepturi de cumpărare sau vânzare la o sumă specificată. | [DEEPSEEK] Cursul de trading promite o abordare diferită bazată pe pattern-uri proprii dezvoltate pe baza psihologiei și statisticii pieței. Se introduce conceptul de warrants - instrumente financiare similare opțiunilor care conferă dreptul de a cumpăra/vinde acțiuni la un preț fix înainte de expirare. | [ANTHROPIC] Dan Toma prezintă un curs de trading bazat pe patternuri proprietare dezvoltate pe psihologie tehnică și statistică. Explică conceptul de warrants ca instrumente financiare similare opțiunilor, emise de companii pentru atragerea de capital.",
+      "data": {
+        "summary": "[OPENAI] Dan Toma oferă o introducere a cursului său de trading, evidențiind că acesta se concentrează pe pattern-uri dezvoltate pe baza psihologiei tehnice și statisticii, diferit de metodele tradiționale. De asemenea, el explică conceptul de warrants, un instrument financiar asociat acțiunilor, ce oferă drepturi de cumpărare sau vânzare la o sumă specificată. | [DEEPSEEK] Cursul de trading promite o abordare diferită bazată pe pattern-uri proprii dezvoltate pe baza psihologiei și statisticii pieței. Se introduce conceptul de warrants - instrumente financiare similare opțiunilor care conferă dreptul de a cumpăra/vinde acțiuni la un preț fix înainte de expirare. | [ANTHROPIC] Dan Toma prezintă un curs de trading bazat pe patternuri proprietare dezvoltate pe psihologie tehnică și statistică. Explică conceptul de warrants ca instrumente financiare similare opțiunilor, emise de companii pentru atragerea de capital.",
+        "key_concepts": [
+          "psihologia tehnică",
+          "warrants",
+          "pattern-uri personalizate",
+          "psihologia pieței",
+          "statistică în trading"
+        ],
+        "pro_tips": [
+          "concentrează-te pe observarea volumului și prețului",
+          "învață ce să nu faci în trading",
+          "Evita metodele comune de pe piață care nu funcționează"
+        ]
+      },
+      "ai_sources": [
+        "openai",
+        "deepseek",
+        "anthropic"
+      ],
+      "source": "user",
+      "learned_at": "2026-04-09T22:30:42.595206"
+    }
+  },
+  "indicators": {},
+  "correlations": [],
+  "signals": [],
+  "research_queue": [
+    {
+      "topic": "Short selling mechanics locate borrow margin interest overnight broker complete guide",
+      "market": "ALL",
+      "priority": 0,
+      "category": "short_fundamentals"
+    },
+    {
+      "topic": "Short selling rules PDT rule 25000 minimum TradeZero Interactive Brokers locate",
+      "market": "ALL",
+      "priority": 0,
+      "category": "short_fundamentals"
+    },
+    {
+      "topic": "Short squeeze mechanics detection avoidance high short interest float rotation",
+      "market": "ALL",
+      "priority": 0,
+      "category": "short_risk"
+    },
+    {
+      "topic": "Short selling CFD Europe vs US locate borrow differences overnight fees risks",
+      "market": "ALL",
+      "priority": 0,
+      "category": "short_fundamentals"
+    },
+    {
+      "topic": "Hard to borrow HTB stocks short availability daily list cost calculation",
+      "market": "ALL",
+      "priority": 0,
+      "category": "short_risk"
+    },
+    {
+      "topic": "Bounce and short pattern 30% rise from open first 2 hours entry stop target",
+      "market": "ALL",
+      "priority": 0,
+      "category": "short_patterns"
+    },
+    {
+      "topic": "Gap and go short 70% premarket gap then 15% push at open short entry rules",
+      "market": "ALL",
+      "priority": 0,
+      "category": "short_patterns"
+    },
+    {
+      "topic": "Parabolic short 500% rise 10 days entry at 50% retracement market maker reset",
+      "market": "ALL",
+      "priority": 0,
+      "category": "short_patterns"
+    },
+    {
+      "topic": "Double top intraday short volume confirmation market maker mechanics entry",
+      "market": "ALL",
+      "priority": 0,
+      "category": "short_patterns"
+    },
+    {
+      "topic": "Engulf short massive volume first 5 minutes float under 5M 8M cumulative",
+      "market": "ALL",
+      "priority": 0,
+      "category": "short_patterns"
+    },
+    {
+      "topic": "Midday rise short 50% from 11AM pattern Monday Friday market maker absence",
+      "market": "ALL",
+      "priority": 0,
+      "category": "short_patterns"
+    },
+    {
+      "topic": "Dual resistance breakdown short two 5-month consolidations 300% spike entry",
+      "market": "ALL",
+      "priority": 0,
+      "category": "short_patterns"
+    },
+    {
+      "topic": "1-2-3 wave short three peaks 60% each declining volume 500% total soclu target",
+      "market": "ALL",
+      "priority": 0,
+      "category": "short_patterns"
+    },
+    {
+      "topic": "Dead cat bounce short failed recovery after large drop statistics entry rules",
+      "market": "ALL",
+      "priority": 0,
+      "category": "short_patterns"
+    },
+    {
+      "topic": "Bear flag short breakdown continuation pattern volume entry confirmation",
+      "market": "ALL",
+      "priority": 0,
+      "category": "short_patterns"
+    },
+    {
+      "topic": "Head and shoulders short pattern neckline break volume target calculation",
+      "market": "ALL",
+      "priority": 0,
+      "category": "short_patterns"
+    },
+    {
+      "topic": "Descending triangle short breakdown statistics target volume confirmation",
+      "market": "ALL",
+      "priority": 0,
+      "category": "short_patterns"
+    },
+    {
+      "topic": "Premarket stock selection short price 3-20 volume 7500 market cap 100-200M float 3-20M",
+      "market": "ALL",
+      "priority": 0,
+      "category": "short_selection"
+    },
+    {
+      "topic": "Float rotation short signal above 5x imminent drop statistics prediction",
+      "market": "ALL",
+      "priority": 0,
+      "category": "short_selection"
+    },
+    {
+      "topic": "Small cap short selling market cap under 500M best candidates statistics patterns",
+      "market": "ALL",
+      "priority": 0,
+      "category": "short_selection"
+    },
+    {
+      "topic": "Biotech stocks short FDA catalyst high volatility specific rules statistics",
+      "market": "ALL",
+      "priority": 0,
+      "category": "short_selection"
+    },
+    {
+      "topic": "SPAC stocks short post-merger decline patterns statistics entry timing",
+      "market": "ALL",
+      "priority": 0,
+      "category": "short_selection"
+    },
+    {
+      "topic": "Offering dilution short signal secondary offering discount triggers decline",
+      "market": "ALL",
+      "priority": 0,
+      "category": "short_selection"
+    },
+    {
+      "topic": "Reverse split stocks short avoid reasons financial distress signal",
+      "market": "ALL",
+      "priority": 0,
+      "category": "short_selection"
+    },
+    {
+      "topic": "Finviz scanner short candidates setup filters volume market cap float criteria",
+      "market": "ALL",
+      "priority": 0,
+      "category": "short_selection"
+    },
+    {
+      "topic": "Best time of day short selling first 2 hours opening range statistics results",
+      "market": "ALL",
+      "priority": 0,
+      "category": "short_timing"
+    },
+    {
+      "topic": "Monday Friday best days short selling market maker absence patterns",
+      "market": "ALL",
+      "priority": 0,
+      "category": "short_timing"
+    },
+    {
+      "topic": "End of month short selling market maker rebalancing window last 3 days",
+      "market": "ALL",
+      "priority": 0,
+      "category": "short_timing"
+    },
+    {
+      "topic": "November February high volume short season market cycles statistics",
+      "market": "ALL",
+      "priority": 0,
+      "category": "short_timing"
+    },
+    {
+      "topic": "Summer low volume short selling reduced position size risk adjustment",
+      "market": "ALL",
+      "priority": 0,
+      "category": "short_timing"
+    },
+    {
+      "topic": "Short position stop loss above recent high candle 1% risk per trade rule",
+      "market": "ALL",
+      "priority": 0,
+      "category": "short_risk"
+    },
+    {
+      "topic": "Short position sizing Kelly criterion 1% daily 5% max loss capital rules",
+      "market": "ALL",
+      "priority": 0,
+      "category": "short_risk"
+    },
+    {
+      "topic": "Short squeeze escape rapidly: how to exit position when squeeze starts",
+      "market": "ALL",
+      "priority": 0,
+      "category": "short_risk"
+    },
+    {
+      "topic": "Profit taking short trades 50% range target partial close discipline rules",
+      "market": "ALL",
+      "priority": 0,
+      "category": "short_risk"
+    },
+    {
+      "topic": "After big profit day inhibit trading 2 days risk management psychology",
+      "market": "ALL",
+      "priority": 0,
+      "category": "short_risk"
+    },
+    {
+      "topic": "Gold XAU short selling when to short overbought signals manipulation patterns",
+      "market": "GOLD",
+      "priority": 0,
+      "category": "short_markets"
+    },
+    {
+      "topic": "US30 Dow Jones short futures YM manipulation overbought institutional rejection",
+      "market": "US30",
+      "priority": 0,
+      "category": "short_markets"
+    },
+    {
+      "topic": "NASDAQ NQ futures short patterns fake breakouts stop hunts manipulation",
+      "market": "NASDAQ",
+      "priority": 0,
+      "category": "short_markets"
+    },
+    {
+      "topic": "Bitcoin crypto short funding rate squeeze detection entry timing patterns",
+      "market": "BTCUSD",
+      "priority": 0,
+      "category": "short_markets"
+    },
+    {
+      "topic": "SP500 ES futures short institutional rejection patterns manipulation",
+      "market": "SP500",
+      "priority": 0,
+      "category": "short_markets"
+    },
+    {
+      "topic": "Market maker short manipulation trap: how MM traps shorts then squeezes",
+      "market": "ALL",
+      "priority": 0,
+      "category": "short_manipulation"
+    },
+    {
+      "topic": "Fake breakout detection short volume confirmation avoid false signals",
+      "market": "ALL",
+      "priority": 0,
+      "category": "short_manipulation"
+    },
+    {
+      "topic": "Pump and dump short entry timing after parabolic rise statistics",
+      "market": "ALL",
+      "priority": 0,
+      "category": "short_manipulation"
+    },
+    {
+      "topic": "Dark pool short signals institutional selling pressure detection methods",
+      "market": "ALL",
+      "priority": 0,
+      "category": "short_manipulation"
+    },
+    {
+      "topic": "Options put flow short confirmation unusual activity signals entry",
+      "market": "ALL",
+      "priority": 0,
+      "category": "short_manipulation"
+    },
+    {
+      "topic": "SEC halt circuit breaker short opportunity trading rules after halt",
+      "market": "ALL",
+      "priority": 0,
+      "category": "short_manipulation"
+    },
+    {
+      "topic": "Short selling psychology fear greed FOMO discipline consistency rules",
+      "market": "ALL",
+      "priority": 0,
+      "category": "short_psychology"
+    },
+    {
+      "topic": "Short seller mistakes chasing setups revenge trading avoiding common errors",
+      "market": "ALL",
+      "priority": 0,
+      "category": "short_psychology"
+    },
+    {
+      "topic": "Trading journal short trades tracking patterns performance improvement",
+      "market": "ALL",
+      "priority": 0,
+      "category": "short_psychology"
+    },
+    {
+      "topic": "Gold XAU/USD long short trading strategies complete patterns",
+      "market": "GOLD",
+      "priority": 1
+    },
+    {
+      "topic": "Gold manipulation pump dump DXY correlation detection",
+      "market": "GOLD",
+      "priority": 1
+    },
+    {
+      "topic": "Gold technical patterns key levels support resistance",
+      "market": "GOLD",
+      "priority": 1
+    },
+    {
+      "topic": "Gold futures GC=F seasonality fundamental analysis",
+      "market": "GOLD",
+      "priority": 2
+    },
+    {
+      "topic": "US30 Dow Jones scalping swing trading complete strategies",
+      "market": "US30",
+      "priority": 1
+    },
+    {
+      "topic": "US30 manipulation institutional moves market maker detection",
+      "market": "US30",
+      "priority": 1
+    },
+    {
+      "topic": "US30 key levels support resistance technical patterns",
+      "market": "US30",
+      "priority": 1
+    },
+    {
+      "topic": "Dow Jones economic calendar Fed rates impact trading",
+      "market": "US30",
+      "priority": 2
+    },
+    {
+      "topic": "NASDAQ NQ scalping strategies complete 1-5 min patterns",
+      "market": "NASDAQ",
+      "priority": 1
+    },
+    {
+      "topic": "NASDAQ smart money order blocks fair value gaps ICT",
+      "market": "NASDAQ",
+      "priority": 1
+    },
+    {
+      "topic": "NASDAQ manipulation fake breakouts stop hunts patterns",
+      "market": "NASDAQ",
+      "priority": 1
+    },
+    {
+      "topic": "NASDAQ opening range ORB VWAP institutional levels",
+      "market": "NASDAQ",
+      "priority": 2
+    },
+    {
+      "topic": "SP500 ES futures trading strategies scalping swing",
+      "market": "SP500",
+      "priority": 1
+    },
+    {
+      "topic": "SP500 OpEx week patterns market maker manipulation",
+      "market": "SP500",
+      "priority": 2
+    },
+    {
+      "topic": "EURUSD trading strategies manipulation liquidity sweeps",
+      "market": "EURUSD",
+      "priority": 1
+    },
+    {
+      "topic": "GBPUSD scalping swing trading patterns manipulation",
+      "market": "GBPUSD",
+      "priority": 1
+    },
+    {
+      "topic": "Forex smart money concepts order blocks killzones",
+      "market": "EURUSD",
+      "priority": 1
+    },
+    {
+      "topic": "Forex session London New York overlap timing patterns",
+      "market": "EURUSD",
+      "priority": 2
+    },
+    {
+      "topic": "Bitcoin BTC trading strategies on-chain signals complete",
+      "market": "BTCUSD",
+      "priority": 1
+    },
+    {
+      "topic": "Bitcoin manipulation pump dump detection funding rate",
+      "market": "BTCUSD",
+      "priority": 1
+    },
+    {
+      "topic": "Crypto market structure BOS CHoCH manipulation",
+      "market": "BTCUSD",
+      "priority": 2
+    },
+    {
+      "topic": "Crude oil WTI CL=F trading strategies manipulation",
+      "market": "CRUDE_OIL",
+      "priority": 1
+    },
+    {
+      "topic": "Oil OPEC supply demand fundamental trading signals",
+      "market": "CRUDE_OIL",
+      "priority": 2
+    },
+    {
+      "topic": "RSI divergence manipulation detection all markets",
+      "market": "ALL",
+      "priority": 1
+    },
+    {
+      "topic": "Volume anomaly detection institutional manipulation",
+      "market": "ALL",
+      "priority": 1
+    },
+    {
+      "topic": "VWAP institutional levels manipulation detection",
+      "market": "ALL",
+      "priority": 1
+    },
+    {
+      "topic": "MACD crossover manipulation histogram divergence",
+      "market": "ALL",
+      "priority": 1
+    },
+    {
+      "topic": "ICT order blocks fair value gaps killzones complete",
+      "market": "ALL",
+      "priority": 1
+    },
+    {
+      "topic": "Risk management position sizing capital preservation",
+      "market": "ALL",
+      "priority": 1
+    },
+    {
+      "topic": "Wyckoff accumulation distribution manipulation stages",
+      "market": "ALL",
+      "priority": 2
+    },
+    {
+      "topic": "ATR stop loss volatility position sizing adjustment",
+      "market": "ALL",
+      "priority": 2
+    }
+  ],
+  "researched_topics": []
+}

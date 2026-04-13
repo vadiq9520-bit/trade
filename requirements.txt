@@ -1,0 +1,78 @@
+# Unified Trading System v16 — Dependente Python
+# Instaleaza cu: pip install -r requirements.txt
+
+flask>=3.0.0
+flask-cors>=4.0.0
+requests>=2.31.0
+python-dotenv>=1.0.0
+
+# Date financiare (OBLIGATORIU — preturi reale)
+yfinance>=0.2.40
+pandas>=2.0.0
+numpy>=1.26.0
+
+# Telegram Bot
+python-telegram-bot[job-queue]>=21.0.0
+
+# AI Providers (optional — pune cheile in .env)
+anthropic>=0.25.0
+openai>=1.14.0
+httpx>=0.27.0
+
+# ── SCANNER SURSE MULTIPLE (v3) ────────────────────────────────────────────────
+# TradingView Screener — sursa principala, 3000+ campuri, API HTTP gratuit
+# Libraria este OPITIONALA — fara ea se foloseste API HTTP direct (fara instalare)
+tradingview-screener>=1.2.0      # optional: pip install tradingview-screener
+
+# Databento — date real-time sub-millisecunda, intreg universul US (~9000 simboluri)
+# Necesita cont + API key (plan free disponibil): https://databento.com
+# Adauga in config.json: { "databento_key": "db-xxxx" }
+# databento>=0.35.0              # optional: pip install databento
+
+# Alpaca Markets — snapshots + streaming, plan paper/free disponibil
+# Necesita cont: https://alpaca.markets
+# Adauga in config.json: { "alpaca_key": "PK...", "alpaca_secret": "..." }
+# alpaca-py>=0.20.0              # optional: pip install alpaca-py
+
+# Yahoo Finance Predefined Screeners — day_gainers, most_actives etc.
+# Inclus automat via requests (deja instalat mai sus), fara dependente extra.
+
+# Finviz HTTP Screener — top gainers din interfata publica Finviz
+# Inclus automat via requests (deja instalat mai sus), fara dependente extra.
+# ──────────────────────────────────────────────────────────────────────────────
+
+# Indicatori tehnici (optional dar recomandat)
+# pandas-ta>=0.3.14b     # dezactiveaza daca da erori
+# TA-Lib                  # necesita instalare separata (vezi README)
+
+# ML (optional)
+# scikit-learn>=1.4.0
+# tensorflow>=2.15.0
+
+# Stiri (optional)
+# tavily-python>=0.3.0
+
+# WebLearner RSS parsing (optional — imbunatateste fetch RSS)
+feedparser>=6.0.0
+
+# ── KB GPU Embedder — cautare semantica in Knowledge Base ─────────────────────
+# NVIDIA GPU (recomandat pentru performanta maxima):
+#   pip install torch --index-url https://download.pytorch.org/whl/cu121
+#   pip install faiss-gpu sentence-transformers
+#
+# CPU only (fara GPU):
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+#   pip install faiss-cpu sentence-transformers
+#
+# Nota: sentence-transformers descarca automat modelul la prima rulare (~22-400MB)
+# Modelul este salvat local in ~/.cache/huggingface/
+#
+# sentence-transformers>=2.7.0   # decommenteaza dupa instalare torch
+# faiss-gpu>=1.7.4               # pentru NVIDIA CUDA
+# faiss-cpu>=1.7.4               # alternativa fara GPU
+
+# ── Browser Automation (TradeZero Web) ───────────────────────────────────────
+# Necesita instalare suplimentara dupa pip install:
+#   playwright install chromium
+# Documentatie: https://playwright.dev/python/
+playwright>=1.44.0
